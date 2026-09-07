@@ -22,6 +22,8 @@
                 @resize-sticker="onResizeSticker"
                 @rotate-sticker="onRotateSticker"
                 @copy-sticker="onCopySticker"
+                @bring-forward-sticker="onBringForwardSticker"
+                @send-backward-sticker="onSendBackwardSticker"
                 @delete-sticker="onDeleteSticker"
             />
             <EditorPanel
@@ -314,6 +316,18 @@ export default {
                     rotation: s.rotation,
                 });
             }
+        },
+        onBringForwardSticker(uid){
+            const i = this.placedStickers.findIndex(s => s.uid === uid);
+            if (i === -1 || i === this.placedStickers.length - 1) return;
+            const arr = this.placedStickers;
+            [arr[i], arr[i + 1]] = [arr[i + 1], arr[i]];
+        },
+        onSendBackwardSticker(uid){
+            const i = this.placedStickers.findIndex(s => s.uid === uid);
+            if (i <= 0) return;
+            const arr = this.placedStickers;
+            [arr[i], arr[i - 1]] = [arr[i - 1], arr[i]];
         },
         onDeleteSticker(uid) {
             this.placedStickers = this.placedStickers.filter(s => s.uid !== uid);
