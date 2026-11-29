@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+language: "en-US"
+
+reviews:
+  profile: "chill"            # "assertive" = more nitpicks; start chill while learning
+  high_level_summary: true
+  poem: false
+  auto_review:
+    enabled: true
+    drafts: false             # don't review Draft PRs until they're ready
+    base_branches:
+      - "main"
+  path_filters:
+    - "!**/*.svg"             # skip huge SVG frames/stickers
+    - "!package-lock.json"
+    - "!composer.lock"
+    - "!public/build/**"
+  path_instructions:
+    - path: "resources/js/**/*.vue"
+      instructions: >
+        Vue 3 code. Check reactivity mistakes, missing emits declarations,
+        event listeners not cleaned up in beforeUnmount, and logic that should
+        move into a composable.
+    - path: "resources/js/composables/**/*.js"
+      instructions: >
+        Composables should be reusable and free of component-specific code.
+        Flag memory leaks (streams, listeners, timers not stopped).
+    - path: "app/**/*.php"
+      instructions: >
+        Laravel code. Check validation via Form Requests, mass-assignment safety,
+        N+1 queries, and that controllers stay thin.
+    - path: "database/migrations/**"
+      instructions: >
+        Check that every migration has a working down() method and sensible indexes.
+
+chat:
+  auto_reply: true
