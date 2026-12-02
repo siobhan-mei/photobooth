@@ -48,13 +48,16 @@ Never push directly to `main`. Every change goes through a Pull Request (PR).
 3. `git checkout -b feature/xx-task`
 4. `git add .`
 5. Commit small and often.
-6. `git push -u origin feature/xx-task`
+6. `git push origin feature/xx-task`
 7. Open a PR, request a review, wait for CodeRabbit + 1 approval.
-8. Squash and merge, then delete the branch.
+8. Squash and merge, then delete the remote branch.
+9. `git checkout main`
+10. `git pull origin main`
+11. `git branch -D feature/xx-task`
 
 ## Commit messages
 
-**Format:** `type/initials-short-description`
+**Format:** `type:initials-short-description`
 
 | Type | Purpose |
 |---|---|

@@ -6,7 +6,7 @@ A free-to-use web photobooth that turns your camera snaps or uploaded photos int
 
 - **Pick a template:** single, double or triple polaroid layouts
 - **Snap or upload:** take photos with your webcam (with a 3-second countdown) or upload and crop your own images
-- **Decorate with stickers:** drag, resize, rotate, duplicate, layer and delete stickers right on the preview
+- **Decorate:** customize your polaroids with stickers, frmes and filters
 
 ## Getting Started
 
