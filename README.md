@@ -2,11 +2,13 @@
 
 A free-to-use web photobooth that turns your camera snaps or uploaded photos into retro polaroid strips.
 
+> **Development Status:** This project is still under development. Features and functionality may change as development progresses.
+
 ## Features
 
 - **Pick a template:** single, double or triple polaroid layouts
-- **Snap or upload:** take photos with your webcam (with a 3-second countdown) or upload and crop your own images
-- **Decorate with stickers:** drag, resize, rotate, duplicate, layer and delete stickers right on the preview
+- **Snap or upload:** take photos with your webcam (with a 3-second countdown) or upload photos
+- **Decorate:** customize your polaroids
 
 ## Getting Started
 
@@ -23,7 +25,7 @@ Make sure these are installed:
 Clone the repository and install dependencies:
 
 ```bash
-https://github.com/siobhan-mei/photobooth.git
+git clone https://github.com/siobhan-mei/photobooth.git
 cd photobooth
 composer install
 npm install
@@ -50,7 +52,6 @@ Then open http://localhost:8000 in your browser.
 ## Configuration
 
 The database is not set up yet.
-```
 
 ## Contributing
 
