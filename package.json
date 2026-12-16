@@ -1,5 +1,6 @@
 {
     "$schema": "https://www.schemastore.org/package.json",
+    "name": "photobooth-app",
     "private": true,
     "type": "module",
     "scripts": {
@@ -25,5 +26,8 @@
         "vue": "^3.5.39",
         "vue-advanced-cropper": "^2.8.9",
         "vue-router": "^4.6.4"
+    },
+    "allowScripts": {
+        "esbuild@0.28.1": true
     }
 }
